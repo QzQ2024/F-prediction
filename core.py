@@ -162,7 +162,7 @@ def predict(filled: pd.DataFrame, scaler, models: dict) -> pd.DataFrame:
     out = pd.DataFrame(index=filled.index)
     preds = []
     for name in MODEL_NAMES:
-        p = models[name].predict(standardD)
+        p = np.clip(models[name].predict(standardD), 0.0, None)
         out[name] = p
         preds.append(p)
     out["Ensemble"] = np.mean(preds, axis=0)
