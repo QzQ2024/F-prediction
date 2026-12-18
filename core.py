@@ -14,7 +14,7 @@ MODELS_DIR = APP_DIR
 
 TARGET_COL = "F(wt%)"
 
-MAJOR_COLS = ["SiO2", "TiO2", "Al2O3", "FeO", "MnO",
+MAJOR_COLS = ["SiO2", "TiO2", "Al2O3", "FeOT", "MnO",
               "MgO", "CaO", "Na2O", "K2O", "P2O5"]
 TRACE_COLS = ["Rb", "Sr", "Y", "Zr", "Nb", "Ba", "La", "Ce",
               "Nd", "Sm", "Eu", "Gd", "Dy", "Er", "Yb"]
