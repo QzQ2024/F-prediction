@@ -9,7 +9,7 @@ from sklearn.impute import IterativeImputer
 from sklearn.neighbors import KNeighborsRegressor
 
 APP_DIR = Path(__file__).resolve().parent
-REFERENCE_PATH = APP_DIR / "DATA_reference.xlsx"         
+REFERENCE_PATH = APP_DIR / "DATA_Reference.xlsx"         
 MODELS_DIR = APP_DIR        
 
 TARGET_COL = "F(wt%)"
