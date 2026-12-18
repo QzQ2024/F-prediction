@@ -6,7 +6,7 @@ import core
 from core import (FEATURE_COLS, MAJOR_COLS, TRACE_COLS, MIN_MAJOR, MIN_TRACE,
                   MODEL_NAMES, REFERENCE_PATH, ZERO_REPLACE)
 
-st.set_page_config(page_title="Fluorine Prediction", layout="wide")
+st.set_page_config(page_title="💻Fluorine Prediction", layout="wide")
 
 @st.cache_data(show_spinner=False)
 def get_reference():
@@ -77,7 +77,7 @@ with st.sidebar:
 
 st.title("Fluorine (F) Prediction")
 st.info(
-    "**Important:** Please report Fe as **FeO** (wt%). "
+    "**Important:** Please report Fe as **FeOT** (wt%). "
     "Major elements are in **wt%**; trace elements are in **ppm**. "
     "The 25 required feature columns are: "
     + ", ".join(FEATURE_COLS) + "."
@@ -88,7 +88,7 @@ st.caption("Upload data with the 25 geochemical feature columns to validate, "
 try:
     scaler, models = get_artifacts()
 except Exception as e:
-    st.error(f"Failed to load exported models from 7-模型: {e}")
+    st.error(f"Failed to load exported models")
     st.stop()
 
 uploaded = st.file_uploader("Upload data for prediction", type=["xlsx", "xls", "csv"])
